@@ -1,0 +1,6 @@
+{
+  "name": "AlgoFrames",
+  "description": "Interactive step-by-step algorithm animation studio featuring Cascade and Winnow quantum key distribution error correction protocols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
